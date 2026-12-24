@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-test-pack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Build
+        run: dotnet build SageUI.sln -c Release
+
+      - name: Test
+        run: dotnet test tests/SageUI.Tests -c Release --no-build --logger "console;verbosity=minimal"
+
+      - name: Pack
+        run: dotnet pack SageUI.sln -c Release --no-build -o artifacts/
+
+      - name: Upload packages
+        uses: actions/upload-artifact@v4
+        with:
+          name: nuget-packages
+          path: artifacts/*.nupkg
+
+      - name: Capture sample screenshots
+        run: |
+          dotnet run --project samples/SageUI.Samples.Gallery -c Release --no-build -- --screenshot gallery.png
+          dotnet run --project samples/SageUI.Samples.Contacts -c Release --no-build -- --screenshot contacts.png
+
+      - name: Upload screenshots
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: "*.png"

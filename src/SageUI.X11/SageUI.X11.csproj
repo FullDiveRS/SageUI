@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Description>SageUI's own native X11 windowing backend for Linux: real windows driven directly through Xlib + GLX (no SDL dependency). Supports GPU rendering via GLX, software rendering via XPutImage, and the X11 selection clipboard.</Description>
+    <PackageId>SageUI.X11</PackageId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SageUI.Core\SageUI.Core.csproj" />
+    <ProjectReference Include="..\SageUI.Skia\SageUI.Skia.csproj" />
+  </ItemGroup>
+
+</Project>

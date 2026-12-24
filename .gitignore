@@ -1,0 +1,21 @@
+# Build artifacts
+bin/
+obj/
+artifacts/
+*.user
+
+# Tools
+.tools/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test output
+TestResults/

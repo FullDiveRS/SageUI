@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Description>Headless backend for SageUI: renders windows off-screen into memory with Skia, simulates input and virtual time. Powers deterministic UI tests and screenshot capture without a display.</Description>
+    <PackageId>SageUI.Headless</PackageId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SageUI.Core\SageUI.Core.csproj" />
+    <ProjectReference Include="..\SageUI.Skia\SageUI.Skia.csproj" />
+    <ProjectReference Include="..\SageUI.Software\SageUI.Software.csproj" />
+  </ItemGroup>
+
+</Project>

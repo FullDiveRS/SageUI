@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Description>SageUI core library: widgets, layouts, themes, data binding, dialogs and the platform abstraction layer. Build fluent, cross-platform desktop applications in C# with a few lines of code.</Description>
+  </PropertyGroup>
+
+</Project>
