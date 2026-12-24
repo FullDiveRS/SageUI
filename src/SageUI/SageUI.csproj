@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Description>SageUI - a fluent, cross-platform UI framework for .NET. Write desktop applications for Windows, macOS and Linux in a few lines of C#: App.Create().Window(w => w.Title("Hello").Content(Ui.VStack(...))).Start(). Includes Skia rendering, SageUI's own native X11 windowing (Linux, no SDL), SDL3 windowing (Windows/macOS) and a headless test backend.</Description>
+    <PackageId>SageUI</PackageId>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <NoWarn>$(NoWarn);CA2255</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SageUI.Core\SageUI.Core.csproj" />
+    <ProjectReference Include="..\SageUI.Skia\SageUI.Skia.csproj" />
+    <ProjectReference Include="..\SageUI.Sdl\SageUI.Sdl.csproj" />
+    <ProjectReference Include="..\SageUI.X11\SageUI.X11.csproj" />
+    <ProjectReference Include="..\SageUI.Headless\SageUI.Headless.csproj" />
+    <ProjectReference Include="..\SageUI.Software\SageUI.Software.csproj" />
+  </ItemGroup>
+
+</Project>

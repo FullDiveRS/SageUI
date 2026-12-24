@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Description>SageUI.Software - the software-rendering and hardware-access library for SageUI. Pure-CPU raster rendering, off-screen render targets and one-call widget-to-PNG snapshots, plus direct access to the graphics, audio and input devices (SDL-backed, dynamic loading, graceful without hardware).</Description>
+    <PackageId>SageUI.Software</PackageId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SageUI.Core\SageUI.Core.csproj" />
+    <ProjectReference Include="..\SageUI.Skia\SageUI.Skia.csproj" />
+  </ItemGroup>
+
+</Project>

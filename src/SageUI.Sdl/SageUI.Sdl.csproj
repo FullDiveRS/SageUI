@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Description>SDL3-based windowing backend for SageUI. Creates real desktop windows on Windows, macOS and Linux through the SDL3 native library (libSDL3).</Description>
+    <PackageId>SageUI.Sdl</PackageId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SageUI.Core\SageUI.Core.csproj" />
+    <ProjectReference Include="..\SageUI.Skia\SageUI.Skia.csproj" />
+  </ItemGroup>
+
+</Project>

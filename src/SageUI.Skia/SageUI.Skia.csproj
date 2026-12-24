@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Description>SkiaSharp rendering backend for SageUI. Draws widgets through the Skia graphics engine and provides text measurement, image decoding and PNG snapshots.</Description>
+    <PackageId>SageUI.Skia</PackageId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="SkiaSharp" Version="2.88.9" />
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux" Version="2.88.9" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SageUI.Core\SageUI.Core.csproj" />
+  </ItemGroup>
+
+</Project>
