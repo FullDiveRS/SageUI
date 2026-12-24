@@ -1,3 +1,5 @@
+## This Project was created by GLM 5.3-FLASH, you may use it, study it or fork it as long as it retains the MIT License
+
 # SageUI
 
 **A fluent, cross-platform UI framework for .NET 8.** Write desktop applications for Windows, macOS and Linux in a few lines of C# — rendered with Skia, windowed by **SageUI's own native X11 backend on Linux** (no SDL needed), SDL3 on Windows/macOS, and fully testable headless.
